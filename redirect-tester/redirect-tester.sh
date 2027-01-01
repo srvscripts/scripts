@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Redirect Chain Checker (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/redirect-tester/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # redirect-tester.sh — follow redirect chains hop by hop and flag loops, long chains, 302s, HTTPS downgrades and bad endings
 # https://srvscripts.com/scripts/redirect-tester/   License: MIT
 #

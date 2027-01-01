@@ -1,6 +1,6 @@
 # AD Nested Group Membership: PowerShell Tree with Loop Detection (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/ad-nested-group-membership/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 <#
 .SYNOPSIS
     Show the full nested group membership tree of an AD user, computer or group, with the path to each group

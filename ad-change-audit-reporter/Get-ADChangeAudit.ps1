@@ -1,6 +1,6 @@
 # AD Change Audit Reporter: Find Who Changed Active Directory (PowerShell) (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/ad-change-audit-reporter/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 <#
 .SYNOPSIS
     Who changed what in Active Directory, when, and (when the logs allow it) from which computer.

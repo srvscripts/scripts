@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Exim Mail Queue Report (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/exim-mail-queue-report/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # exim-mail-queue-report.sh — find out what is filling the Exim queue on a cPanel server
 # https://srvscripts.com/scripts/exim-mail-queue-report/   License: MIT
 #

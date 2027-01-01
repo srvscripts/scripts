@@ -1,6 +1,6 @@
 # AD Privileged Group Report: Domain Admins and adminCount Audit (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/ad-privileged-group-report/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 <#
 .SYNOPSIS
     Report every account that is a direct or nested member of the privileged AD groups, plus adminCount=1 orphans.

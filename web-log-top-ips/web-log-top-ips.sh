@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Access Log Top IPs and Bots Report (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/web-log-top-ips/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # web-log-top-ips.sh — who is hitting the web server right now: top IPs, agents, URLs, bots and WordPress floods
 # https://srvscripts.com/scripts/web-log-top-ips/   License: MIT
 #

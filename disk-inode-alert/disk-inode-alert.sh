@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Disk and Inode Alert (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/disk-inode-alert/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # disk-inode-alert.sh — warn before a filesystem runs out of space or inodes, with growth rate and days-to-full
 # https://srvscripts.com/scripts/disk-inode-alert/   License: MIT
 #

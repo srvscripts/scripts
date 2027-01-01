@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # PHP-FPM Slow Log Analyzer (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/php-fpm-slowlog-analyzer/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # php-fpm-slowlog-analyzer.sh — group PHP-FPM slow log entries by script, stack frame and plugin, and count max_children hits per pool
 # https://srvscripts.com/scripts/php-fpm-slowlog-analyzer/   License: MIT
 #

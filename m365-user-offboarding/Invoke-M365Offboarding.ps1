@@ -1,6 +1,6 @@
 # Microsoft 365 User Offboarding PowerShell Script (with -WhatIf) (v1.1.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/m365-user-offboarding/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 <#
 .SYNOPSIS
     Microsoft 365 user offboarding: block sign-in, revoke sessions, optionally convert the mailbox to shared,

@@ -1,6 +1,6 @@
 # Inactive AD Accounts Report: PowerShell Script with Safe Disable (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/inactive-ad-accounts-report/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 <#
 .SYNOPSIS
     Find AD user and computer accounts with no logon for N days (lastLogonTimestamp), report them to CSV and

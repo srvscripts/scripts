@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # WordPress Version Audit: Find Every WordPress Site and Its Version (v1.1.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/wordpress-version-audit/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 #
 # wordpress-version-audit.sh
 # Find every WordPress install on a cPanel, DirectAdmin or plain Linux server,

@@ -1,6 +1,6 @@
 # Entra ID Inactive Users Report: signInActivity PowerShell Script (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/entra-inactive-users-report/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 <#
 .SYNOPSIS
     Find inactive Microsoft Entra ID (Microsoft 365) users from signInActivity: members and guests,

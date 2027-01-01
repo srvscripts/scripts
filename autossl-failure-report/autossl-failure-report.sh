@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # AutoSSL DCV Failures Report (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/autossl-failure-report/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # autossl-failure-report.sh — which domains AutoSSL cannot secure, why, and which certificates expire soon
 # https://srvscripts.com/scripts/autossl-failure-report/   License: MIT
 #

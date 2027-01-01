@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # cPanel Account Inventory (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/cpanel-account-inventory/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # cpanel-account-inventory.sh — one row per cPanel account: domains, IP, package, owner, disk, mail, databases, PHP
 # https://srvscripts.com/scripts/cpanel-account-inventory/   License: MIT
 #

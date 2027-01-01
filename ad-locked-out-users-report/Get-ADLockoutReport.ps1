@@ -1,6 +1,6 @@
 # Locked Out AD Users Report: PowerShell Script with Lockout Source (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/ad-locked-out-users-report/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 <#
 .SYNOPSIS
     List locked-out AD users and the computer each lockout came from (event 4740 on the PDC emulator).

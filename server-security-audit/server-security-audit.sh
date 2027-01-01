@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Server Security Audit Script (v2.3.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/server-security-audit/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # server-security-audit.sh — read-only security baseline check for Linux servers
 # https://srvscripts.com/scripts/server-security-audit/   License: MIT
 # Version: 2.3.0  (2.3.0: firewall PASS now needs a catch-all deny; shadowed or ban-only DROPs are WARN)

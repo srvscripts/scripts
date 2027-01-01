@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Inode Usage Report: Top Directories by File Count per Account (v1.1.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/inode-usage-report/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 #
 # inode-usage-report.sh
 # Report inode (file count) usage per hosting account and list the top N

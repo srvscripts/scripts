@@ -1,6 +1,6 @@
 # Block RDP Brute Force on Windows Server: PowerShell Script (v1.0.1) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/rdp-brute-force-blocker/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 <#
 .SYNOPSIS
     Block RDP brute-force sources on Windows Server: counts failed logons (Security event 4625, logon

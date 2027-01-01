@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Server Inventory Report (v1.0.1) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/server-inventory-report/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # server-inventory-report.sh — one-page inventory of a Linux server: hardware, network, panel, stack, security, backups
 # https://srvscripts.com/scripts/server-inventory-report/   License: MIT
 #

@@ -1,6 +1,6 @@
 # Exchange Online Message Trace to CSV: Get-MessageTraceV2 Script (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/exo-message-trace-report/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 <#
 .SYNOPSIS
     Exchange Online message trace to CSV with Get-MessageTraceV2: filter by sender, recipient, status,

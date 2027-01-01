@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # cPanel PHP Version Audit (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/cpanel-php-version-audit/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # cpanel-php-version-audit.sh — every domain's PHP version on a cPanel server, with end-of-life flags
 # https://srvscripts.com/scripts/cpanel-php-version-audit/   License: MIT
 #

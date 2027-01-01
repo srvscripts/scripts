@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # cPanel Disk Usage Report (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/cpanel-disk-usage-report/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # cpanel-disk-usage-report.sh — per-account disk usage on a cPanel/WHM server
 # https://srvscripts.com/scripts/cpanel-disk-usage-report/   License: MIT
 #

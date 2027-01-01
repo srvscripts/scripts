@@ -1,6 +1,6 @@
 # Kerberos RC4 Audit Script: Find RC4 Accounts and Tickets (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/kerberos-rc4-audit/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 <#
 .SYNOPSIS
     Find AD accounts that still allow (or only allow) Kerberos RC4, and optionally the RC4 tickets your DCs

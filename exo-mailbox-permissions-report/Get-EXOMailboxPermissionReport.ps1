@@ -1,6 +1,6 @@
 # Exchange Online Mailbox Permissions Report: FullAccess, SendAs (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/exo-mailbox-permissions-report/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 <#
 .SYNOPSIS
     Exchange Online mailbox permissions report: FullAccess, SendAs and SendOnBehalf for every mailbox

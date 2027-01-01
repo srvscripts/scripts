@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Backup Verify Script (v2.1.2) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/backup-verify/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # backup-verify.sh — prove every backup series exists, is fresh, is not shrinking, and opens
 # https://srvscripts.com/scripts/backup-verify/   License: MIT
 # Version: 2.1.2

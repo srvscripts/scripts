@@ -1,6 +1,6 @@
 # Secure Boot 2023 Certificate Check: PowerShell Script for Many PCs (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/secure-boot-cert-check/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 <#
 .SYNOPSIS
     Secure Boot 2023 certificate status for one or many Windows computers: Secure Boot state, whether the

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # SSL Expiry Check Script: Free Network Test for Web and Mail (v1.1.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/ssl-expiry-check/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # ssl-expiry-check.sh — warn before TLS certificates expire, and flag certificates browsers would reject
 # https://srvscripts.com/scripts/ssl-expiry-check/   License: MIT   Version 1.1.0
 #

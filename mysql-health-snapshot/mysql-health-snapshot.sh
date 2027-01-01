@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # MySQL Health Snapshot Script: Free 10-Second MariaDB Check (v1.0.0) - from srvScripts.com
 # Source, docs and updates: https://srvscripts.com/scripts/mysql-health-snapshot/
-# Copyright (c) 2026 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
+# Copyright (c) 2027 srvScripts.com. MIT licence: if you copy, share or adapt this script, keep this notice and credit srvScripts.com.
 # mysql-health-snapshot.sh — one-page health check for MariaDB / MySQL
 # https://srvscripts.com/scripts/mysql-health-snapshot/   License: MIT
 #
